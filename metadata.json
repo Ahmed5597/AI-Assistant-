@@ -1,0 +1,6 @@
+{
+  "name": "OmniOperate AI",
+  "description": "An autonomous AI operator that navigates apps, extracts info, and executes cross-app workflows through a technical command center.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
